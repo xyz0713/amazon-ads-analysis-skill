@@ -1,0 +1,3 @@
+# Optional but recommended: stores Client Secrets and Refresh Tokens in the OS keychain.
+keyring>=25,<27
+

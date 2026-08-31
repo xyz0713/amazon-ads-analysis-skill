@@ -1,0 +1,6 @@
+interface:
+  display_name: "Amazon Ads Analysis"
+  short_description: "Analyze multiple Amazon Ads accounts safely"
+  default_prompt: "Use $amazon-ads-analysis-skill to analyze delivery across my selected Amazon Ads accounts."
+policy:
+  allow_implicit_invocation: true
